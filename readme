@@ -1,0 +1,18 @@
+# Bootstrap Landing Page
+
+A clean and modern landing page built using **Bootstrap 5**.
+
+## Features
+- Fully responsive layout
+- Hero section
+- Feature blocks
+- Pricing section
+
+## Usage
+Simply open `index.html` in your browser.
+You can customise the content and colours easily.
+
+---
+
+**Tip:** You can pin this repo in your GitHub profile as  
+*“Responsive Landing Page Using Bootstrap 5”*
